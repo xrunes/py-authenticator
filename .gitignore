@@ -1,0 +1,6 @@
+accounts.json
+__pycache__/
+build/
+dist/
+auth.spec
+manage.spec
