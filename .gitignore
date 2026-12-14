@@ -4,3 +4,5 @@ build/
 dist/
 auth.spec
 manage.spec
+auth.exe
+manage.exe
